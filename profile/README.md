@@ -1,8 +1,12 @@
+[![Trinverge Labs — Built with intelligence. Proven by evidence.](../brand/banner.svg)](https://trinverge-labs.github.io/trinverge-website/)
+
 # Trinverge Labs
 
 **Built with intelligence. Proven by evidence.**
 
 An independent technology initiative based in Braga, Portugal. We explore practical AI systems, quantitative research and mobile-first software.
+
+[Website](https://trinverge-labs.github.io/trinverge-website/) · [Brand assets & guidelines](../brand/README.md)
 
 ## Three divisions
 
